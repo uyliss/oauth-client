@@ -1,7 +1,7 @@
 {
-  "client_id": "https://uyliss.github.io/mushu-oauth/client.json",
-  "client_name": "Mushu (Muse de Uylis)",
-  "client_uri": "https://uyliss.github.io/mushu-oauth/",
+  "client_id": "https://uyliss.github.io/oauth-client/client.json",
+  "client_name": "Assistente pessoal",
+  "client_uri": "https://uyliss.github.io/oauth-client/",
   "redirect_uris": [
     "https://agent.meta.ai/api/hatch/oauth/callback"
   ],
