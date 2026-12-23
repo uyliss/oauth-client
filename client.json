@@ -1,0 +1,12 @@
+{
+  "client_id": "https://uyliss.github.io/mushu-oauth/client.json",
+  "client_name": "Mushu (Muse de Uylis)",
+  "client_uri": "https://uyliss.github.io/mushu-oauth/",
+  "redirect_uris": [
+    "https://agent.meta.ai/api/hatch/oauth/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid profile email offline_access"
+}
