@@ -1,1 +1,1 @@
-# mushu-oauth
+# oauth-client
